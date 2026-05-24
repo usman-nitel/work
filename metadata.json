@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Professional Portfolio",
+  "description": "A high-performance system developer portfolio showcasing case studies, secure spam-resistant contact validations, modular dark mode toggling, and smooth scroll animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
